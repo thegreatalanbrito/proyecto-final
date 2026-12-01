@@ -28,5 +28,13 @@ namespace proyecto67
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void ToolStripButton1Click(object sender, EventArgs e)
+		{
+			Form2 f2 = new Form2();
+			this.Hide();
+			f2.Show();
+			
+		}
 	}
 }
